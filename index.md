@@ -14,9 +14,9 @@ Lectures are held in room D10 room 225 building D10 (Reymonta 19).
 - Curve fitting and regression   [Lecture](/FILES/stat_esa_9.pdf)
 - Point estimation cont. (MMM MLS, MML) [Lecture](/FILES/stat_esa_10.pdf)
 - Error Propagation Formula, PCA [Lecture](/FILES/stat_esa_11.pdf)
-- Exam  (requirement: positive grade from the tutorial and laboratory): 
-- Retake exam: 
-- Second retake exam: 
+- Exam  (requirement: positive grade from the tutorial and laboratory): 28,01.2028
+- Retake exam: 4.02.2027
+- Second retake exam: 11.02.2027
 - Final Grade is calculated as: 0.3 Tutorial + 0.2 Laboratory + 0.5 Exam + lecture activity
 
 
