@@ -10,8 +10,8 @@ Lectures are held in room D10 room 225 building D10 (Reymonta 19).
 - Confidence intervals  [Lecture](/FILES/stat_6.pdf)
 - Point estimation  [Lecture](/FILES/stat_5.pdf)
 - Hypothesis testing  [Lecture](/FILES/stat_7.pdf)
-- Tests for means and variance cont. [Lecture](/FILES/stat_esa_8.pdf)
-- Curve fitting and regression   [Lecture](/FILES/stat_esa_9.pdf)
+- Tests for means and variance cont. [Lecture](/FILES/stat_8.pdf)
+- Curve fitting and regression   [Lecture](/FILES/stat_9.pdf)
 - Point estimation cont. (MMM MLS, MML) [Lecture](/FILES/stat_esa_10.pdf)
 - Error Propagation Formula, PCA [Lecture](/FILES/stat_esa_11.pdf)
 - Exam  (requirement: positive grade from the tutorial and laboratory): 28.01.2027
